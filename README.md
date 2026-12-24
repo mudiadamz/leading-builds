@@ -4,7 +4,7 @@ Tiga build nyata dari Adam Mudianto, developer lead: keputusannya, yang dipotong
 
 **[Buka halamannya](https://mudiadamz.github.io/leading-builds/)**
 
-![Cara saya memimpin sebuah build](og.png)
+![Satu game, dari ide sampai tanggal rilis](og.png)
 
 ---
 
