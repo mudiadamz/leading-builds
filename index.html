@@ -33,6 +33,8 @@ header img{width:128px;height:128px;border-radius:50%;display:block}
 h1{font-size:clamp(2.1rem,9vw,3.4rem);line-height:1.05;letter-spacing:-.025em;margin:0 0 12px;text-wrap:balance}
 .who{font-size:1.2rem;line-height:1.45;margin:0;color:#f3ead9;max-width:32em}
 .who b{color:var(--gold);font-weight:650}
+.also{margin:12px 0 0;font-size:.95rem;line-height:1.5;color:#cfc5b4;max-width:34em}
+.also a{color:var(--gold)}
 .go{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
 .go a{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:8px;font-weight:650;text-decoration:none;color:#fff;border:1px solid #5c5244}
 .go a.main{background:var(--gold);color:var(--dark);border-color:var(--gold)}
@@ -68,6 +70,9 @@ footer a{margin-right:18px;display:inline-block;padding:6px 0}
  header img{width:190px;height:190px;order:2}
  dl div{display:grid;grid-template-columns:130px 1fr}
 }
+figure{margin:0 0 16px;max-width:390px}
+figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px}
+figcaption{margin-top:6px;font-size:.9rem;line-height:1.45;color:var(--soft)}
 article dl{gap:14px;margin:0 0 14px}
 article dt{color:var(--soft);font-size:.95rem}
 .proof{display:flex;flex-wrap:wrap;gap:4px 20px}
@@ -109,7 +114,7 @@ code{font-size:.92em;background:#f5f0e6;border-radius:4px;padding:1px 4px;overfl
       <div><dt>Yang salah</dt><dd>Versi lengkap pertama lulus semua 33 test. Padahal kalau jempol masih mengetuk saat ronde habis, layar skornya langsung tertutup sebelum sempat dibaca. Ada juga syarat yang ikut longgar waktu tanggalnya maju: uji di HP asli tadinya wajib, sekarang tidak lagi menahan rilis.</dd></div>
       <div><dt>Hasilnya</dt><dd>Layar skornya sudah diperbaiki. Game ini dijadwalkan rilis 31 Desember 2026. Sampai 25 Desember baru diuji dengan simulasi, belum dengan pemain sungguhan. Link-nya menyusul di sini pada hari rilis.</dd></div>
     </dl>
-
+    <p class="proof"><a href="https://admuiux.com/blog/cara-memajukan-tanggal-rilis">Tulisannya</a></p>
   </article>
   <article id="nota">
     <h3>Aplikasi yang mengubah chat jadi nota</h3>
@@ -140,6 +145,7 @@ code{font-size:.92em;background:#f5f0e6;border-radius:4px;padding:1px 4px;overfl
 <section id="cara">
   <h2>Yang saya jaga selama membuat</h2>
   <p>Syarat rilis game ditulis sebelum kodenya. Salah satunya, layar tidak boleh berhenti lebih dari setengah detik di tengah ronde. Waktu tanggalnya maju, suara dan menu kedua dikeluarkan lebih dulu. Setelah 33 test lulus, ronde utuhnya tetap dimainkan dengan simulasi, dan dari situ bug layar skor ketahuan. Catatan seperti ini ada di ketiga project, termasuk bagian yang salah.</p>
+  <p class="proof"><a href="https://admuiux.com/blog/software-makin-cepat-arti-selesai">Tulisan saya soal arti selesai</a></p>
 </section>
 
 <section id="kontak">
