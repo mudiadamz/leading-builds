@@ -108,6 +108,7 @@ code{font-size:.92em;background:#f5f0e6;border-radius:4px;padding:1px 4px;overfl
     <h3>Game untuk browser HP</h3>
     <p class="case"><span>Rilis 31 Desember 2026</span>Semua test lulus: 33 dari 33<strong>Skornya hilang sebelum dibaca</strong></p>
     <a class="steps" href="one-build.png"><img src="one-build.png" width="1080" height="1350" alt="Lima langkah satu game: empat ide, dua sketsa, isi dipotong dan rilis maju dari 12 Jan ke 31 Des, satu bug, rilis 31 Des 12.00 WIB"></a>
+
     <dl>
       <div><dt>Keputusannya</dt><dd>Ada empat ide. Dua dibuat sketsanya sampai bisa dimainkan, lalu diuji dengan pemain simulasi. Di ide yang terpilih, pemain yang membidik mendapat 1.627 poin dan yang asal ketuk 444. Artinya cara bermain memang berpengaruh.</dd></div>
       <div><dt>Yang dipotong</dt><dd>Rencana pertama rilis 12 Januari. Tiga minggu terlalu lama untuk game pertama, jadi tanggalnya maju ke 31 Desember. Suara, menu kedua, ronde harian, dan tantangan antarteman pindah ke sesudah rilis.</dd></div>
@@ -118,8 +119,9 @@ code{font-size:.92em;background:#f5f0e6;border-radius:4px;padding:1px 4px;overfl
   </article>
   <article id="nota">
     <h3>Aplikasi yang mengubah chat jadi nota</h3>
-    <p class="case"><span>Chat dari pembeli: beras 5kg 70rb</span>Rp&nbsp;70.000 atau Rp&nbsp;350.000?<strong>Aplikasinya bertanya dulu</strong></p>
+    <p class="case"><span>Contoh chat pesanan: beras 5kg 70rb</span>Rp&nbsp;70.000 atau Rp&nbsp;350.000?<strong>Aplikasinya bertanya dulu</strong></p>
 
+    <a class="steps" href="nota.png"><img src="nota.png" width="1080" height="1350" alt="Sebelum: beras dihitung Rp 350.000. Sesudah: aplikasi bertanya apakah 70.000 itu per kg atau untuk semuanya" loading="lazy"></a>
     <dl>
       <div><dt>Keputusannya</dt><dd>Kapan aplikasi boleh menghitung sendiri, dan kapan harus bertanya. "2 risol 5rb" langsung dihitung, dengan pilihan lain satu ketukan di sebelahnya. "beras 5kg 70rb" ditanyakan dulu, karena bisa berarti per kilo atau untuk semuanya.</dd></div>
       <div><dt>Yang dipotong</dt><dd>Versi pertama hanya mengerjakan satu hal, yaitu mengubah chat menjadi nota. Daftar pesanan menyusul di versi 0.2.0. Foto dan pesan suara sampai sekarang belum bisa dibaca.</dd></div>
@@ -132,6 +134,7 @@ code{font-size:.92em;background:#f5f0e6;border-radius:4px;padding:1px 4px;overfl
     <h3>agent-gate, pembatas izin untuk AI agent</h3>
     <p class="case"><span>AI agent mau push ke refs/heads/main</span>Versi 0.4.0: boleh<strong>Versi 0.5.0: ditolak</strong></p>
 
+    <a class="steps" href="gate.png"><img src="gate.png" width="1080" height="1240" alt="Sebelum: dua permintaan push ke main lolos. Sesudah: keduanya ditolak" loading="lazy"></a>
     <dl>
       <div><dt>Keputusannya</dt><dd>Kalau catatannya gagal ditulis, tindakannya ditolak. Pekerjaan bisa berhenti hanya karena satu file tidak bisa ditulis, tetapi tidak ada tindakan yang diizinkan tanpa jejak.</dd></div>
       <div><dt>Yang dipotong</dt><dd>Pola nama branch seperti <code>feature/*</code> ditunda. Pola itu praktis, tetapi <code>feature/x:main</code> juga cocok dengannya, dan itu artinya push ke main. Untuk sementara nama branch ditulis satu per satu.</dd></div>
