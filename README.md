@@ -4,7 +4,7 @@ Tiga build nyata dari Adam Mudianto, developer lead: keputusannya, yang dipotong
 
 **[Buka halamannya](https://mudiadamz.github.io/leading-builds/)**
 
-![Satu game, dari ide sampai tanggal rilis](og.png)
+![Tiga build: game di HP, chat jadi nota, dan izin AI agent](og.png)
 
 ---
 
