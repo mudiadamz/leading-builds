@@ -20,11 +20,15 @@ Anda membuat game? [Kirim ke sini](https://gaming.men/kirim-game).
 
 ![Tiga build: game di HP, chat jadi nota, dan izin AI agent](og.png)
 
-| Build | Satu keputusan | Satu kesalahan |
-|---|---|---|
-| [Piring Kondangan](https://piring.admuiux.com), game untuk browser HP | Rilis dimajukan dari 12 Januari ke 31 Desember, dan isinya dipotong | Versi lengkap pertama lulus 33 test, padahal layar skornya bisa tertutup sebelum dibaca |
-| [Chat Jadi Nota](https://nota.admuiux.com) | Kalau harganya bisa berarti dua hal, aplikasinya bertanya dulu | "beras 5kg 70rb" sempat dihitung Rp 350.000, dan test-nya tetap lulus |
-| [agent-gate](https://boleh-nggak.admuiux.com), pembatas izin AI agent | Kalau catatannya gagal ditulis, tindakannya ditolak | Contoh aturan saya sempat meloloskan push ke `refs/heads/main` |
+- **[Piring Kondangan](https://piring.admuiux.com)**, game untuk browser HP
+  - Keputusan: rilis dimajukan dari 12 Januari ke 31 Desember, dan isinya dipotong.
+  - Kesalahan: versi lengkap pertama lulus 33 test, padahal layar skornya bisa tertutup sebelum dibaca.
+- **[Chat Jadi Nota](https://nota.admuiux.com)**, chat pesanan jadi nota
+  - Keputusan: kalau harganya bisa berarti dua hal, aplikasinya bertanya dulu.
+  - Kesalahan: "beras 5kg 70rb" sempat dihitung Rp 350.000, dan test-nya tetap lulus.
+- **[agent-gate](https://boleh-nggak.admuiux.com)**, pembatas izin AI agent
+  - Keputusan: kalau catatannya gagal ditulis, tindakannya ditolak.
+  - Kesalahan: contoh aturan saya sempat meloloskan push ke `refs/heads/main`.
 
 Ceritanya lengkap ada di [halamannya](https://mudiadamz.github.io/leading-builds/).
 
